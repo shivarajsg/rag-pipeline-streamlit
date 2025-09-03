@@ -1,0 +1,11 @@
+streamlit
+pandas
+PyPDF2
+openpyxl
+faiss-cpu
+sentence-transformers
+duckduckgo-search
+ddgs
+torch
+langchain
+langchain-community
